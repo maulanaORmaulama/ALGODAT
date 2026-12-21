@@ -109,6 +109,61 @@ import sorting.MergeSort;
 | Graph | BFS, DFS: O(V + E); Dijkstra: O((V + E) log V); Prim: O(E log V); Kruskal: O(E log E) |
 | Sorting | See [sorting/README.md](sorting/README.md) |
 
+## Output and Testing Results
+
+### Output per Library
+
+Screenshots of each library's run are stored in `resource/OutPutLibrary/`.
+
+#### Queue
+![Queue output](resource/OutPutLibrary/Queue.png)
+
+Run with: `java -cp out demo.MainQueue`
+
+#### Stack
+![Stack output](resource/OutPutLibrary/Stack.png)
+
+Run with: `java -cp out demo.MainStack`
+
+#### Linked List
+![Linked list output](resource/OutPutLibrary/Linkedlist.png)
+
+Run with: `java -cp out demo.MainLinkedList`
+
+#### Tree
+![Tree output](resource/OutPutLibrary/Tree.png)
+
+Run with: `java -cp out demo.MainTree`
+
+#### Graph
+![Graph output](resource/OutPutLibrary/Graph.png)
+
+Run with: `java -cp out demo.MainGraph`
+
+#### Sorting
+![Sorting output](resource/OutPutLibrary/Sorting.png)
+
+Run with: `java -cp out demo.MainSort`
+
+### Sorting Benchmark Results
+
+Benchmark results are stored in `resource/TestingResult/`. Each file is one run of `MainBenchmark`. Execution times differ between runs because they depend on the machine.
+
+#### Run 1
+![Sorting test run 1](resource/TestingResult/Sorting1.png)
+
+#### Run 2
+![Sorting test run 2](resource/TestingResult/sorting2.png)
+
+#### Run 3
+![Sorting test run 3](resource/TestingResult/Sorting3.png)
+
+Expected pattern: the O(n²) algorithms (Bubble, Selection, Insertion) grow sharply from n = 1,000 to n = 10,000, while Merge Sort and Quick Sort stay fast at n = 100,000.
+
+### Unit Testing
+
+Each demo was run and its output was checked against the expected result. For sorting, the output was compared with `Arrays.sort()`, and the check returned `true`.
+
 ## Author
 
 Maulana Isna Andika
