@@ -169,6 +169,4 @@ Each demo was run and its output was checked against the expected result. For so
 
 ## Author
 
-NAME  : Maulana Isna Andika
-NIM   : F1D02510072
-CLASS : A
+NAME  : Maulana Isna Andika | NIM   : F1D02510072 | CLASS : A
